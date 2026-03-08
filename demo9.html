@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Reserve a seat for street-style flavor at Neon Bites — bold street food, vibrant nightlife vibes, and the city's best food truck experience.">
+    <title>Neon Bites | Reserve a Seat for Street-Style Flavor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="shared-styles.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #1A1A2E;
+            --bg-secondary: #16213E;
+            --bg-card: #222244;
+            --text-primary: #F5F5F5;
+            --text-secondary: #A5A5C0;
+            --accent: #FF6B35;
+            --accent-dark: #E05020;
+            --accent-light: rgba(255, 107, 53, .12);
+            --border: rgba(255, 107, 53, .15);
+            --shadow: rgba(0, 0, 0, .3);
+            --shadow-hover: rgba(255, 107, 53, .2);
+            --font-heading: 'Bungee', sans-serif;
+            --font-body: 'Space Grotesk', sans-serif;
+            --whatsapp: #25D366;
+            --cta-grad: linear-gradient(135deg, #FF6B35 0%, #FFD166 100%);
+            --skeleton-a: #222244;
+            --skeleton-b: #2a2a4e;
+            --nav-bg: rgba(26, 26, 46, .75);
+            --nav-bg-scroll: rgba(26, 26, 46, .95);
+            --footer-bg: #0D0D1A;
+        }
+
+        body {
+            background: #1A1A2E;
+            color: #F5F5F5
+        }
+
+        .navbar-brand {
+            color: #F5F5F5 !important
+        }
+
+        .nav-link {
+            color: #F5F5F5 !important
+        }
+
+        .hero-title {
+            font-size: 3.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px
+        }
+
+        .section-title {
+            text-transform: uppercase;
+            letter-spacing: 2px
+        }
+
+        .hero-badge {
+            background: var(--accent);
+            color: #fff;
+            font-family: var(--font-heading)
+        }
+
+        .dish-badge {
+            background: var(--accent);
+            color: #fff
+        }
+
+        .contact-form .form-control {
+            background: #222244;
+            border-color: rgba(255, 107, 53, .15);
+            color: #F5F5F5
+        }
+
+        .contact-form .form-control::placeholder {
+            color: #A5A5C0
+        }
+
+        .contact-form .form-control:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(255, 107, 53, .1)
+        }
+
+        .mobile-sticky-bar {
+            background: #222244;
+            border-color: rgba(255, 107, 53, .15)
+        }
+
+        .mobile-sticky-bar .btn-call {
+            background: #F5F5F5;
+            color: #1A1A2E
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1)
+        }
+
+        .section-divider {
+            background: linear-gradient(90deg, #FF6B35, #FFD166)
+        }
+
+        .btn-cta-white {
+            color: #1A1A2E
+        }
+
+        .btn-cta-white:hover {
+            color: #1A1A2E
+        }
+
+        .footer {
+            background: #0D0D1A
+        }
+    </style>
+</head>
+
+<body>
+    <div class="skeleton-wrapper" id="skeletonLoader">
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-glass fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">🌮 <span>NEON</span> BITES</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Eats</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Story</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Hype</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Find Us</a></li>
+                    <li class="nav-item ms-2"><a class="nav-link nav-cta" href="#order">GRAB A SEAT</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="hero-badge">🌮 STREET EATS</span>
+                    <h1 class="hero-title">Reserve a Seat for <span class="accent-text">Street-Style</span> Flavor</h1>
+                    <p class="hero-subtitle">Where the streets come alive! Neon Bites serves the boldest, most explosive
+                        street food in the city — dripping with sauce, packed with crunch, and served with attitude.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#menu" class="btn-primary-custom"><i class="bi bi-fire"></i> THE MENU</a>
+                        <a href="tel:+919876543210" class="btn-outline-custom"><i class="bi bi-telephone"></i> Call</a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="hero-img-wrapper" data-parallax>
+                        <img src="https://images.pexels.com/photos/2233729/pexels-photo-2233729.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Vibrant street food tacos with neon lights in the background at night market">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="menu">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title"><span class="accent-text">STREET</span> BANGERS</h2>
+                <p class="section-subtitle">The ones that break the internet</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="popular">Popular</button>
+                <button class="filter-btn" data-filter="chef">Chef Special</button>
+            </div>
+            <div class="row g-4" id="dishGrid">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100" data-category="popular">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/2092507/pexels-photo-2092507.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Overloaded street-style nachos with cheese, jalapeños and fiery salsa">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">🔥 ICONIC</span>
+                            <h5 class="card-title">Neon Loaded Nachos</h5>
+                            <p class="card-text">Crunchy tortilla chips drowning in cheese sauce, jalapeños, pulled
+                                chicken, and our neon salsa.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200" data-category="popular">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/2233729/pexels-photo-2233729.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Spicy Korean-style fried chicken tacos with slaw">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">⭐ VIRAL</span>
+                            <h5 class="card-title">K-Town Fire Tacos</h5>
+                            <p class="card-text">Korean fried chicken, gochujang glaze, pickled daikon, and crunchy slaw
+                                in soft tacos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-category="chef">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Triple-stacked smash burger with neon orange sauce">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">👨‍🍳 NEW DROP</span>
+                            <h5 class="card-title">Midnight Smash</h5>
+                            <p class="card-text">Triple-stacked smashed patties with neon sauce, crispy onions, and
+                                smoked cheddar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-alt" id="features">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">THE <span class="accent-text">NEON</span> WAY</h2>
+                <p class="section-subtitle">Street food elevated to an art form</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-fire"></i></div>
+                        <h5>Bold Flavors</h5>
+                        <p>Sauces crafted on fire, literally</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-moon-stars"></i></div>
+                        <h5>Late Night</h5>
+                        <p>Open till 2 AM for night owls</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-music-note-beamed"></i></div>
+                        <h5>Live DJ</h5>
+                        <p>Beats and bites every weekend</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-camera"></i></div>
+                        <h5>Instagrammable</h5>
+                        <p>Neon walls for the perfect shot</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="counter-section" id="stats">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="10">0</span>+</div>
+                        <div class="counter-label">Years on the Street</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="5000">0</span>+</div>
+                        <div class="counter-label">Street Food Fans</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="50">0</span>+</div>
+                        <div class="counter-label">Street Eats</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="slide-right" data-aos-duration="1000">
+                    <img class="about-img"
+                        src="https://images.pexels.com/photos/1552635/pexels-photo-1552635.jpeg?auto=compress&cs=tinysrgb&w=800"
+                        alt="Neon-lit street food counter with vibrant urban atmosphere">
+                </div>
+                <div class="col-lg-6" data-aos="slide-left" data-aos-duration="1000">
+                    <h2 class="section-title">THE <span class="accent-text">NEON BITES</span> STORY</h2>
+                    <p class="text-secondary-custom">Neon Bites started as a food truck with one mission: bring the
+                        world's most explosive street food flavors to the city. Now, with 10+ years under our belt and
+                        an FSSAI-certified kitchen, we've become THE destination for late-night eats.</p>
+                    <p class="text-secondary-custom">From Seoul to Mexico City, our menu is a global street food trip.
+                        Every dish is made fresh, loaded with flavor, and served with the energy only the streets can
+                        bring.</p>
+                    <a href="#contact" class="btn-primary-custom mt-3"><i class="bi bi-geo-alt"></i> FIND US</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-alt" id="testimonials">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">STREET <span class="accent-text">REVIEWS</span></h2>
+                <p class="section-subtitle">What the night owls say</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"The nachos are absolutely insane! Best late-night spot in the city. The neon vibe is
+                            everything. 🔥"</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Zara">
+                            <div>
+                                <div class="reviewer-name">Zara K.</div>
+                                <div class="reviewer-desc">Night Owl</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"K-Town tacos are life! The DJ nights make it the perfect weekend hangout. Can't get enough."
+                        </p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Dev">
+                            <div>
+                                <div class="reviewer-name">Dev P.</div>
+                                <div class="reviewer-desc">Foodie Creator</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"The Midnight Smash burger is the best thing I've ever eaten at 1 AM. This place is
+                            legendary."</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Anika">
+                            <div>
+                                <div class="reviewer-name">Anika R.</div>
+                                <div class="reviewer-desc">Regular Since Day 1</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="order">
+        <div class="container" data-aos="fade-up">
+            <h2>THE STREETS ARE CALLING 🌮</h2>
+            <p>Grab your seat or get it delivered — street-style flavor, any time, any place.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="tel:+919876543210" class="btn-cta-white"><i class="bi bi-telephone-fill"></i> CALL</a>
+                <a href="https://wa.me/919876543210" class="btn-cta-outline"><i class="bi bi-whatsapp"></i> WHATSAPP</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding contact-section" id="contact">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">FIND <span class="accent-text">US</span></h2>
+                <p class="section-subtitle">We're where the neon glows</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-info-item"><i class="bi bi-geo-alt-fill"></i>
+                        <div>
+                            <h6>Location</h6>
+                            <p>Kamla Nagar, North Delhi</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-telephone-fill"></i>
+                        <div>
+                            <h6>Phone</h6>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-clock-fill"></i>
+                        <div>
+                            <h6>Hours</h6>
+                            <p>Mon–Sun: 5 PM – 2 AM</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-scooter"></i>
+                        <div>
+                            <h6>Delivery</h6>
+                            <p>Dine-in | Takeaway | Late Night Delivery</p>
+                        </div>
+                    </div>
+                    <div class="map-wrapper"><iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.948!2d77.2167!3d28.6315"
+                            allowfullscreen loading="lazy" title="Map"></iframe></div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+                    <form class="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6"><input type="text" class="form-control" placeholder="Name"></div>
+                            <div class="col-md-6"><input type="email" class="form-control" placeholder="Email"></div>
+                            <div class="col-md-6"><input type="tel" class="form-control" placeholder="Phone"></div>
+                            <div class="col-md-6"><input type="text" class="form-control" placeholder="Subject"></div>
+                            <div class="col-12"><textarea class="form-control" rows="5"
+                                    placeholder="Message"></textarea></div>
+                            <div class="col-12"><button type="submit"
+                                    class="btn-primary-custom w-100 justify-content-center"><i class="bi bi-send"></i>
+                                    SEND</button></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5>🌮 <span style="color:var(--accent)">NEON</span> BITES</h5>
+                    <p>The city's boldest street food destination. Open late, served fresh, dripping with flavor.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home">Home</a></li>
+                        <li class="mb-2"><a href="#menu">Eats</a></li>
+                        <li class="mb-2"><a href="#about">Story</a></li>
+                        <li class="mb-2"><a href="#contact">Find Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt"></i> Kamla Nagar, Delhi</p>
+                    <p><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                    <p><i class="bi bi-clock"></i> 5 PM – 2 AM</p>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Follow Us</h5>
+                    <div class="footer-social"><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a
+                            href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#"
+                            aria-label="Twitter"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Neon Bites. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" aria-label="WhatsApp"><i
+            class="bi bi-whatsapp"></i></a>
+    <div class="mobile-sticky-bar"><a href="tel:+919876543210" class="btn btn-call"><i class="bi bi-telephone-fill"></i>
+            Call</a><a href="#order" class="btn btn-order"><i class="bi bi-bag-fill"></i> Order</a></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="shared-scripts.js"></script>
+</body>
+
+</html>

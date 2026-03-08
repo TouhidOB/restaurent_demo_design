@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Reserve the perfect space for your special occasion at Grand Soirée — elegant event dining, group reservations, and bespoke celebrations.">
+    <title>Grand Soirée | Reserve the Perfect Space for Your Special Occasion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;600;700&family=Raleway:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link href="shared-styles.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #F8F5FF;
+            --bg-secondary: #F0EBFA;
+            --bg-card: #FFFFFF;
+            --text-primary: #2D1B4E;
+            --text-secondary: #6B5B8A;
+            --accent: #6B3FA0;
+            --accent-dark: #542F80;
+            --accent-light: rgba(107, 63, 160, .1);
+            --border: #D4C6E8;
+            --shadow: rgba(45, 27, 78, .06);
+            --shadow-hover: rgba(107, 63, 160, .12);
+            --font-heading: 'Bodoni Moda', serif;
+            --font-body: 'Raleway', sans-serif;
+            --whatsapp: #25D366;
+            --cta-grad: linear-gradient(135deg, #6B3FA0 0%, #C0C0C0 100%);
+            --skeleton-a: #d4c6e8;
+            --skeleton-b: #f0ebfa;
+            --nav-bg: rgba(248, 245, 255, .75);
+            --nav-bg-scroll: rgba(248, 245, 255, .95);
+            --footer-bg: #2D1B4E;
+        }
+
+        .section-title {
+            letter-spacing: 1px
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            letter-spacing: 1px
+        }
+
+        .section-divider {
+            background: linear-gradient(90deg, #6B3FA0, #C0C0C0)
+        }
+    </style>
+</head>
+
+<body>
+    <div class="skeleton-wrapper" id="skeletonLoader">
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-glass fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">✨ <span>Grand</span> Soirée</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-2"><a class="nav-link nav-cta" href="#order">Book Event</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="hero-badge">🎉 Celebrate with Us</span>
+                    <h1 class="hero-title">Reserve the Perfect Space for Your <span class="accent-text">Special
+                            Occasion</span></h1>
+                    <p class="hero-subtitle">From intimate celebrations to grand corporate events, Grand Soirée offers
+                        exquisite venues, bespoke menus, and flawless event management to make your occasion truly
+                        extraordinary.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#menu" class="btn-primary-custom"><i class="bi bi-calendar-event"></i> Event Menu</a>
+                        <a href="tel:+919876543210" class="btn-outline-custom"><i class="bi bi-telephone"></i>
+                            Enquire</a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="hero-img-wrapper" data-parallax>
+                        <img src="https://images.pexels.com/photos/169190/pexels-photo-169190.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Elegant event dining hall with purple and silver decorations and grand chandeliers">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="menu">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Event <span class="accent-text">Signature</span> Dishes</h2>
+                <p class="section-subtitle">Curated menus for occasions that matter</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="popular">Popular</button>
+                <button class="filter-btn" data-filter="chef">Chef Special</button>
+            </div>
+            <div class="row g-4" id="dishGrid">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100" data-category="popular">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/2641886/pexels-photo-2641886.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Elegant steak plating for formal event dining">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">🎉 Gala Choice</span>
+                            <h5 class="card-title">Prime Rib Carving</h5>
+                            <p class="card-text">Slow-roasted prime rib carved tableside with rosemary jus and truffle
+                                mashed potatoes.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200" data-category="popular">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/8753647/pexels-photo-8753647.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Seafood platter for corporate events and celebrations">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">⭐ Crowd Pleaser</span>
+                            <h5 class="card-title">Grand Seafood Tower</h5>
+                            <p class="card-text">Tiered display of oysters, prawns, crab legs, and lobster tails with
+                                champagne mignonette.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-category="chef">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/769289/pexels-photo-769289.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Dessert station with artisan petit fours and chocolate">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">👨‍🍳 Chef Special</span>
+                            <h5 class="card-title">Dessert Symphony</h5>
+                            <p class="card-text">Artisan petit fours, chocolate fountains, and customized wedding cakes
+                                by our pastry chef.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-alt" id="features">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">The <span class="accent-text">Soirée</span> Experience</h2>
+                <p class="section-subtitle">Everything you need for a perfect event</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-building"></i></div>
+                        <h5>Banquet Halls</h5>
+                        <p>3 stunning venues, 50-500 guests</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-clipboard-check"></i></div>
+                        <h5>Event Planning</h5>
+                        <p>Dedicated coordinator for your event</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-palette2"></i></div>
+                        <h5>Custom Decor</h5>
+                        <p>Tailored themes and decorations</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-music-note-list"></i></div>
+                        <h5>Live Entertainment</h5>
+                        <p>DJ, live bands, and performers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="counter-section" id="stats">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="10">0</span>+</div>
+                        <div class="counter-label">Years of Events</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="5000">0</span>+</div>
+                        <div class="counter-label">Events Hosted</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="50">0</span>+</div>
+                        <div class="counter-label">Menu Selections</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="slide-right" data-aos-duration="1000">
+                    <img class="about-img"
+                        src="https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg?auto=compress&cs=tinysrgb&w=800"
+                        alt="Grand Soirée ballroom with elegant purple lighting and formal table settings">
+                </div>
+                <div class="col-lg-6" data-aos="slide-left" data-aos-duration="1000">
+                    <h2 class="section-title">About <span class="accent-text">Grand Soirée</span></h2>
+                    <p class="text-secondary-custom">Grand Soirée has been the city's premier event dining destination
+                        for over a decade. From weddings and anniversary celebrations to corporate galas and launch
+                        parties, we create flawless events with bespoke menus and world-class service.</p>
+                    <p class="text-secondary-custom">Our FSSAI-certified kitchens, 3 stunning banquet venues, and
+                        dedicated event coordinators ensure every detail is perfect. Let us make your special occasion
+                        truly unforgettable.</p>
+                    <a href="#contact" class="btn-primary-custom mt-3"><i class="bi bi-calendar-event"></i> Plan Your
+                        Event</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-alt" id="testimonials">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Event <span class="accent-text">Testimonials</span></h2>
+                <p class="section-subtitle">Celebrations our guests will never forget</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Our wedding reception was absolutely magical. The food, decor, and coordination were
+                            flawless!"</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Priya">
+                            <div>
+                                <div class="reviewer-name">Priya & Raj</div>
+                                <div class="reviewer-desc">Wedding Reception</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Hosted our company's annual gala here. 300 guests, impeccable service, and world-class
+                            cuisine."</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Amit">
+                            <div>
+                                <div class="reviewer-name">Amit V.</div>
+                                <div class="reviewer-desc">Corporate Event</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"The 50th anniversary celebration was perfect. Every detail was handled with grace and
+                            professionalism."</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Meena">
+                            <div>
+                                <div class="reviewer-name">Meena S.</div>
+                                <div class="reviewer-desc">Anniversary Party</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="order">
+        <div class="container" data-aos="fade-up">
+            <h2>Let's Plan Something Extraordinary ✨</h2>
+            <p>Contact our event team to create a bespoke experience for your special occasion.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="tel:+919876543210" class="btn-cta-white"><i class="bi bi-telephone-fill"></i> Call Now</a>
+                <a href="https://wa.me/919876543210" class="btn-cta-outline"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding contact-section" id="contact">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Get In <span class="accent-text">Touch</span></h2>
+                <p class="section-subtitle">Let's start planning your event</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-info-item"><i class="bi bi-geo-alt-fill"></i>
+                        <div>
+                            <h6>Location</h6>
+                            <p>Greater Kailash, New Delhi</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-telephone-fill"></i>
+                        <div>
+                            <h6>Phone</h6>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-clock-fill"></i>
+                        <div>
+                            <h6>Hours</h6>
+                            <p>Mon–Sun: 11 AM – 12 AM</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-people"></i>
+                        <div>
+                            <h6>Capacity</h6>
+                            <p>50 to 500 guests</p>
+                        </div>
+                    </div>
+                    <div class="map-wrapper"><iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.948!2d77.2167!3d28.6315"
+                            allowfullscreen loading="lazy" title="Map"></iframe></div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+                    <form class="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6"><input type="text" class="form-control" placeholder="Name"></div>
+                            <div class="col-md-6"><input type="email" class="form-control" placeholder="Email"></div>
+                            <div class="col-md-6"><input type="tel" class="form-control" placeholder="Phone"></div>
+                            <div class="col-md-6"><input type="text" class="form-control" placeholder="Event Type">
+                            </div>
+                            <div class="col-12"><textarea class="form-control" rows="5"
+                                    placeholder="Tell us about your event"></textarea></div>
+                            <div class="col-12"><button type="submit"
+                                    class="btn-primary-custom w-100 justify-content-center"><i class="bi bi-send"></i>
+                                    Submit Enquiry</button></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5>✨ <span style="color:var(--accent)">Grand</span> Soirée</h5>
+                    <p>The city's premier event dining destination for weddings, galas, and celebrations.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home">Home</a></li>
+                        <li class="mb-2"><a href="#menu">Menu</a></li>
+                        <li class="mb-2"><a href="#about">About</a></li>
+                        <li class="mb-2"><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt"></i> Greater Kailash, Delhi</p>
+                    <p><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                    <p><i class="bi bi-clock"></i> 11 AM – 12 AM</p>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Follow Us</h5>
+                    <div class="footer-social"><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a
+                            href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#"
+                            aria-label="Twitter"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Grand Soirée. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" aria-label="WhatsApp"><i
+            class="bi bi-whatsapp"></i></a>
+    <div class="mobile-sticky-bar"><a href="tel:+919876543210" class="btn btn-call"><i class="bi bi-telephone-fill"></i>
+            Call</a><a href="#order" class="btn btn-order"><i class="bi bi-bag-fill"></i> Book</a></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="shared-scripts.js"></script>
+</body>
+
+</html>

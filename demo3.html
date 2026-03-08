@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Your neighborhood table is ready at The Spice Corner — warm, friendly community dining with authentic local flavors.">
+    <title>The Spice Corner | Your Neighborhood Table is Ready</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Lora:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link href="shared-styles.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #FFF8F0;
+            --bg-secondary: #FFF1E6;
+            --bg-card: #FFFFFF;
+            --text-primary: #3D2B1F;
+            --text-secondary: #7A6558;
+            --accent: #E07B39;
+            --accent-dark: #C4642A;
+            --accent-light: rgba(224, 123, 57, .12);
+            --border: #EDE0D4;
+            --shadow: rgba(61, 43, 31, .06);
+            --shadow-hover: rgba(224, 123, 57, .12);
+            --font-heading: 'Lora', serif;
+            --font-body: 'Nunito', sans-serif;
+            --whatsapp: #25D366;
+            --cta-grad: linear-gradient(135deg, #E07B39 0%, #C4642A 100%);
+            --skeleton-a: #ede0d4;
+            --skeleton-b: #fff1e6;
+            --nav-bg: rgba(255, 248, 240, .75);
+            --nav-bg-scroll: rgba(255, 248, 240, .95);
+            --footer-bg: #3D2B1F;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="skeleton-wrapper" id="skeletonLoader">
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-glass fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">The <span>Spice</span> Corner 🍛</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-2"><a class="nav-link nav-cta" href="#order">Order Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="hero-badge">🏠 Community Favorite</span>
+                    <h1 class="hero-title">Your <span class="accent-text">Neighborhood</span> Table is Ready</h1>
+                    <p class="hero-subtitle">Come home to authentic flavors! We've been serving our community's favorite
+                        dishes with love for over a decade. Fresh ingredients, warm smiles, and recipes passed down
+                        through generations.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#menu" class="btn-primary-custom"><i class="bi bi-book"></i> See Our Menu</a>
+                        <a href="tel:+919876543210" class="btn-outline-custom"><i class="bi bi-telephone"></i> Call
+                            Us</a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="hero-img-wrapper" data-parallax>
+                        <img src="https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Warm and welcoming neighborhood restaurant with colorful Indian dishes on wooden table">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="menu">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Our <span class="accent-text">Favorite</span> Dishes</h2>
+                <p class="section-subtitle">Honest food made with big flavors and bigger hearts</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="popular">Popular</button>
+                <button class="filter-btn" data-filter="chef">Chef Special</button>
+            </div>
+            <div class="row g-4" id="dishGrid">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100" data-category="popular">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Authentic butter chicken with naan bread from The Spice Corner">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">🔥 Everyone's Fav</span>
+                            <h5 class="card-title">Mom's Butter Chicken</h5>
+                            <p class="card-text">Our legendary butter chicken recipe passed down through three
+                                generations — the taste of home.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200" data-category="popular">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/2679501/pexels-photo-2679501.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Special thali platter with dal, rice, sabzi, and roti">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">⭐ Best Seller</span>
+                            <h5 class="card-title">Grand Family Thali</h5>
+                            <p class="card-text">A complete meal with dal, rice, 3 sabzis, roti, pickles, and dessert.
+                                Pure hometown comfort.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-category="chef">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/2673353/pexels-photo-2673353.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Spicy paneer tikka masala garnished with onion rings">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">👨‍🍳 Chef Special</span>
+                            <h5 class="card-title">Smoky Paneer Tikka</h5>
+                            <p class="card-text">Tandoor-grilled cottage cheese marinated in smoky spices, served
+                                sizzling with mint chutney.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-alt" id="features">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Why We're the <span class="accent-text">Neighborhood</span> Pick</h2>
+                <p class="section-subtitle">What makes us your go-to local spot</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-egg-fried"></i></div>
+                        <h5>Home-Style Cooking</h5>
+                        <p>Recipes from generations of love</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-shield-check"></i></div>
+                        <h5>Squeaky Clean</h5>
+                        <p>FSSAI certified, spotless kitchen</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-truck"></i></div>
+                        <h5>Free Delivery</h5>
+                        <p>Free delivery within 5 km radius</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-people"></i></div>
+                        <h5>Family Friendly</h5>
+                        <p>Kids play area & family seating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="counter-section" id="stats">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="10">0</span>+</div>
+                        <div class="counter-label">Years Serving You</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="5000">0</span>+</div>
+                        <div class="counter-label">Happy Neighbors</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="50">0</span>+</div>
+                        <div class="counter-label">Homestyle Dishes</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="slide-right" data-aos-duration="1000">
+                    <img class="about-img"
+                        src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=800"
+                        alt="Warm interior of The Spice Corner with community dining tables">
+                </div>
+                <div class="col-lg-6" data-aos="slide-left" data-aos-duration="1000">
+                    <h2 class="section-title">Our <span class="accent-text">Story</span></h2>
+                    <p class="text-secondary-custom">The Spice Corner started as a small kitchen with big dreams — to
+                        bring the authentic flavors of home-cooked Indian food to our wonderful community. Over 10 years
+                        and 5,000+ happy neighbors later, we're still cooking with the same love and passion.</p>
+                    <p class="text-secondary-custom">Every dish is crafted with locally-sourced, fresh ingredients and
+                        time-tested recipes. We believe food tastes best when it's made with heart, and that's exactly
+                        what you'll taste in every bite.</p>
+                    <a href="#contact" class="btn-primary-custom mt-3"><i class="bi bi-geo-alt"></i> Come Say Hello!</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-alt" id="testimonials">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Love from Our <span class="accent-text">Neighbors</span></h2>
+                <p class="section-subtitle">What the community says about us</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Feels like eating at my grandmother's house! The thali is amazing and the staff treats you
+                            like family."</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Sunita Ji">
+                            <div>
+                                <div class="reviewer-name">Sunita Ji</div>
+                                <div class="reviewer-desc">Neighbor Since 2016</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Best butter chicken in the area, hands down! We come here every weekend with the whole
+                            family."</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Ravi Kumar">
+                            <div>
+                                <div class="reviewer-name">Ravi Kumar</div>
+                                <div class="reviewer-desc">Weekend Regular</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"My kids love the paneer tikka and the play area. It's the perfect family restaurant in our
+                            colony!"</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Neha Gupta">
+                            <div>
+                                <div class="reviewer-name">Neha Gupta</div>
+                                <div class="reviewer-desc">Family Diner</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="order">
+        <div class="container" data-aos="fade-up">
+            <h2>Craving Something Delicious? 🍽️</h2>
+            <p>Order now and get it delivered hot to your doorstep, or come visit your favorite neighborhood restaurant!
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="tel:+919876543210" class="btn-cta-white"><i class="bi bi-telephone-fill"></i> Call Now</a>
+                <a href="https://wa.me/919876543210" class="btn-cta-outline"><i class="bi bi-whatsapp"></i> WhatsApp
+                    Order</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding contact-section" id="contact">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Find <span class="accent-text">Us</span></h2>
+                <p class="section-subtitle">We're right in your neighborhood!</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-info-item"><i class="bi bi-geo-alt-fill"></i>
+                        <div>
+                            <h6>Location</h6>
+                            <p>Sector 18, Noida, Uttar Pradesh</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-telephone-fill"></i>
+                        <div>
+                            <h6>Phone</h6>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-clock-fill"></i>
+                        <div>
+                            <h6>Hours</h6>
+                            <p>Mon–Sun: 10 AM – 10 PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-truck"></i>
+                        <div>
+                            <h6>Delivery</h6>
+                            <p>Dine-in | Takeaway | Home Delivery</p>
+                        </div>
+                    </div>
+                    <div class="map-wrapper"><iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.948!2d77.2167!3d28.6315"
+                            allowfullscreen loading="lazy" title="Map"></iframe></div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+                    <form class="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6"><input type="text" class="form-control" placeholder="Your Name"></div>
+                            <div class="col-md-6"><input type="email" class="form-control" placeholder="Your Email">
+                            </div>
+                            <div class="col-md-6"><input type="tel" class="form-control" placeholder="Phone"></div>
+                            <div class="col-md-6"><input type="text" class="form-control" placeholder="Subject"></div>
+                            <div class="col-12"><textarea class="form-control" rows="5"
+                                    placeholder="Your Message"></textarea></div>
+                            <div class="col-12"><button type="submit"
+                                    class="btn-primary-custom w-100 justify-content-center"><i class="bi bi-send"></i>
+                                    Send Message</button></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5>The <span style="color:var(--accent)">Spice</span> Corner 🍛</h5>
+                    <p>Your neighborhood's favorite destination for authentic, home-style Indian cuisine.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home">Home</a></li>
+                        <li class="mb-2"><a href="#menu">Menu</a></li>
+                        <li class="mb-2"><a href="#about">About</a></li>
+                        <li class="mb-2"><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt"></i> Sector 18, Noida</p>
+                    <p><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                    <p><i class="bi bi-clock"></i> 10 AM – 10 PM</p>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Follow Us</h5>
+                    <div class="footer-social"><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a
+                            href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#"
+                            aria-label="Twitter"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Spice Corner. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><i
+            class="bi bi-whatsapp"></i></a>
+    <div class="mobile-sticky-bar"><a href="tel:+919876543210" class="btn btn-call"><i class="bi bi-telephone-fill"></i>
+            Call</a><a href="#order" class="btn btn-order"><i class="bi bi-bag-fill"></i> Order Now</a></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="shared-scripts.js"></script>
+</body>
+
+</html>

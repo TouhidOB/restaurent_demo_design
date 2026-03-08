@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Universal Restaurant Design — 12 premium, fully animated restaurant website templates ready for deployment.">
+    <title>Universal Restaurant Design | 12 Premium Templates</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        :root {
+            --bg: #0A0A0F;
+            --surface: #13131A;
+            --surface-2: #1A1A24;
+            --border: rgba(255, 255, 255, .06);
+            --text: #F5F5F7;
+            --text-2: #8E8E9A;
+            --accent-1: #7C3AED;
+            --accent-2: #EC4899;
+            --accent-3: #F97316;
+            --grad: linear-gradient(135deg, #7C3AED, #EC4899, #F97316);
+            --radius: 20px;
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            padding: 2rem
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse 60% 50% at 50% 30%, rgba(124, 58, 237, .12), transparent 70%), radial-gradient(ellipse 40% 40% at 70% 60%, rgba(236, 72, 153, .08), transparent 60%);
+            pointer-events: none
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+            background: var(--surface-2);
+            border: 1px solid var(--border);
+            border-radius: 50px;
+            padding: .5rem 1.2rem;
+            font-size: .8rem;
+            font-weight: 500;
+            color: var(--text-2);
+            margin-bottom: 1.5rem;
+            letter-spacing: 1px;
+            text-transform: uppercase
+        }
+
+        .hero-badge span {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent-2);
+            animation: pulse-dot 2s infinite
+        }
+
+        @keyframes pulse-dot {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1)
+            }
+
+            50% {
+                opacity: .4;
+                transform: scale(1.5)
+            }
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.8rem, 6vw, 5.5rem);
+            font-weight: 800;
+            line-height: 1.08;
+            margin-bottom: 1.5rem;
+            letter-spacing: -.02em
+        }
+
+        .hero h1 .grad-text {
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: var(--text-2);
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.7
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap
+        }
+
+        .stat {
+            text-align: center
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .stat-label {
+            font-size: .8rem;
+            color: var(--text-2);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: .2rem
+        }
+
+        .scroll-hint {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: .5rem;
+            color: var(--text-2);
+            font-size: .75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            animation: float 3s ease-in-out infinite
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateX(-50%) translateY(0)
+            }
+
+            50% {
+                transform: translateX(-50%) translateY(-8px)
+            }
+        }
+
+        .scroll-arrow {
+            width: 20px;
+            height: 20px;
+            border-right: 2px solid var(--text-2);
+            border-bottom: 2px solid var(--text-2);
+            transform: rotate(45deg)
+        }
+
+        /* GRID SECTION */
+        .grid-section {
+            padding: 4rem 2rem 6rem
+        }
+
+        .grid-section .section-header {
+            text-align: center;
+            margin-bottom: 3.5rem
+        }
+
+        .grid-section .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            margin-bottom: .75rem
+        }
+
+        .grid-section .section-header p {
+            color: var(--text-2);
+            font-size: 1.05rem;
+            max-width: 550px;
+            margin: 0 auto
+        }
+
+        .grid-section .section-header .line {
+            width: 60px;
+            height: 3px;
+            background: var(--grad);
+            margin: 1rem auto 0;
+            border-radius: 10px
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 1.75rem;
+            max-width: 1400px;
+            margin: 0 auto
+        }
+
+        /* CARD */
+        .demo-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            transition: all .4s cubic-bezier(.22, 1, .36, 1);
+            position: relative;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column
+        }
+
+        .demo-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(124, 58, 237, .25);
+            box-shadow: 0 20px 60px rgba(124, 58, 237, .1), 0 0 0 1px rgba(124, 58, 237, .15)
+        }
+
+        /* SCREENSHOT PREVIEW */
+        .card-preview {
+            position: relative;
+            height: 240px;
+            overflow: hidden;
+            background: var(--surface-2)
+        }
+
+        .card-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            transition: transform .6s cubic-bezier(.22, 1, .36, 1), filter .4s
+        }
+
+        .demo-card:hover .card-preview img {
+            transform: scale(1.05);
+            filter: brightness(.7)
+        }
+
+        .card-preview .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, .5));
+            z-index: 1;
+            opacity: 0;
+            transition: .4s
+        }
+
+        .demo-card:hover .overlay {
+            opacity: 1
+        }
+
+        .card-preview .preview-label {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 3;
+            background: rgba(255, 255, 255, .95);
+            color: #111;
+            padding: .6rem 1.8rem;
+            border-radius: 50px;
+            font-size: .8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            opacity: 0;
+            transition: .4s;
+            white-space: nowrap;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, .2)
+        }
+
+        .demo-card:hover .preview-label {
+            opacity: 1
+        }
+
+        .card-preview .color-strip {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            z-index: 2
+        }
+
+        .card-content {
+            padding: 1.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column
+        }
+
+        .card-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: .4rem;
+            font-size: .7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent-2);
+            margin-bottom: .6rem
+        }
+
+        .card-tag .tag-dot {
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: currentColor
+        }
+
+        .card-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: .4rem
+        }
+
+        .card-desc {
+            font-size: .88rem;
+            color: var(--text-2);
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            flex: 1
+        }
+
+        .card-meta {
+            display: flex;
+            gap: .6rem;
+            flex-wrap: wrap
+        }
+
+        .meta-chip {
+            background: var(--surface-2);
+            border: 1px solid var(--border);
+            border-radius: 50px;
+            padding: .3rem .75rem;
+            font-size: .7rem;
+            color: var(--text-2);
+            font-weight: 500
+        }
+
+        /* FOOTER */
+        .landing-footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            border-top: 1px solid var(--border);
+            color: var(--text-2);
+            font-size: .85rem
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:768px) {
+            .hero-stats {
+                gap: 2rem
+            }
+
+            .card-grid {
+                grid-template-columns: 1fr
+            }
+
+            .hero h1 {
+                font-size: 2.5rem
+            }
+        }
+
+        @media(max-width:500px) {
+            .card-grid {
+                grid-template-columns: 1fr
+            }
+
+            .hero {
+                padding: 2rem 1rem
+            }
+
+            .grid-section {
+                padding: 3rem 1rem 4rem
+            }
+        }
+
+        /* STAGGER ANIMATION */
+        .demo-card {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: cardIn .6s forwards
+        }
+
+        .demo-card:nth-child(1) {
+            animation-delay: .05s
+        }
+
+        .demo-card:nth-child(2) {
+            animation-delay: .1s
+        }
+
+        .demo-card:nth-child(3) {
+            animation-delay: .15s
+        }
+
+        .demo-card:nth-child(4) {
+            animation-delay: .2s
+        }
+
+        .demo-card:nth-child(5) {
+            animation-delay: .25s
+        }
+
+        .demo-card:nth-child(6) {
+            animation-delay: .3s
+        }
+
+        .demo-card:nth-child(7) {
+            animation-delay: .35s
+        }
+
+        .demo-card:nth-child(8) {
+            animation-delay: .4s
+        }
+
+        .demo-card:nth-child(9) {
+            animation-delay: .45s
+        }
+
+        .demo-card:nth-child(10) {
+            animation-delay: .5s
+        }
+
+        .demo-card:nth-child(11) {
+            animation-delay: .55s
+        }
+
+        .demo-card:nth-child(12) {
+            animation-delay: .6s
+        }
+
+        @keyframes cardIn {
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge"><span></span> Template Collection</div>
+            <h1>Universal Restaurant <span class="grad-text">Design System</span></h1>
+            <p>12 premium, fully animated restaurant website templates — each with a unique identity, color palette, and
+                brand personality. Click any card to preview.</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">12</div>
+                    <div class="stat-label">Templates</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">14</div>
+                    <div class="stat-label">Files</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">1</div>
+                    <div class="stat-label">Shared CSS</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">∞</div>
+                    <div class="stat-label">Possibilities</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section class="grid-section" id="templates">
+        <div class="section-header">
+            <h2>Template Showcase</h2>
+            <p>Each template opens directly in the browser — no build tools required</p>
+            <div class="line"></div>
+        </div>
+
+        <div class="card-grid">
+
+            <!-- Demo 1 -->
+            <a href="demo1.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo1.png"
+                        alt="The Golden Plate — Minimal & Elegant restaurant template preview" loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#C9A96E,#3E3E3E)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 01</div>
+                    <div class="card-name">The Golden Plate</div>
+                    <div class="card-desc">Minimal & elegant with soft beige tones and gold accents. Playfair Display
+                        headings, refined dining aesthetic.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Elegant</span>
+                        <span class="meta-chip">Light</span>
+                        <span class="meta-chip">Serif</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 2 -->
+            <a href="demo2.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo2.png" alt="Noir & Gold — Premium luxury dark restaurant template preview"
+                        loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#C5A55A,#0D0D0D)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 02</div>
+                    <div class="card-name">Noir & Gold</div>
+                    <div class="card-desc">Premium luxury with dark background and gold accents. Cormorant Garamond
+                        headings, exclusive fine-dining appeal.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Luxury</span>
+                        <span class="meta-chip">Dark</span>
+                        <span class="meta-chip">Gold</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 3 -->
+            <a href="demo3.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo3.png" alt="Ghar Ka Swaad — Friendly local restaurant template preview"
+                        loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#E86A33,#5C3A1E)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 03</div>
+                    <div class="card-name">Ghar Ka Swaad</div>
+                    <div class="card-desc">Friendly & local with warm orange and brown tones. Lora headings,
+                        neighborhood homestyle restaurant vibe.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Warm</span>
+                        <span class="meta-chip">Local</span>
+                        <span class="meta-chip">Homestyle</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 4 -->
+            <a href="demo4.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo4.png" alt="UrbanBites — Modern urban restaurant template preview"
+                        loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#3B6CF7,#2952CC)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 04</div>
+                    <div class="card-name">UrbanBites</div>
+                    <div class="card-desc">Modern urban with clean white and blue accents. Sora headings, contemporary
+                        city dining experience.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Modern</span>
+                        <span class="meta-chip">Urban</span>
+                        <span class="meta-chip">Clean</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 5 -->
+            <a href="demo5.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo5.png"
+                        alt="Heritage Kitchen — Rustic traditional restaurant template preview" loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#6B4226,#4E2C14)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 05</div>
+                    <div class="card-name">Heritage Kitchen</div>
+                    <div class="card-desc">Rustic & traditional with earthy brown and olive tones. Merriweather
+                        headings, heritage wood-fire cooking theme.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Rustic</span>
+                        <span class="meta-chip">Heritage</span>
+                        <span class="meta-chip">Earthy</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 6 -->
+            <a href="demo6.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo6.png" alt="Bean & Brew — Cozy cafe and coffee shop template preview"
+                        loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#6F4E37,#553A25)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 06</div>
+                    <div class="card-name">Bean & Brew</div>
+                    <div class="card-desc">Cafe & coffee with soft cream and coffee brown accents. Libre Baskerville
+                        headings, cozy artisan cafe atmosphere.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Cafe</span>
+                        <span class="meta-chip">Cozy</span>
+                        <span class="meta-chip">Coffee</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 7 -->
+            <a href="demo7.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo7.png" alt="BlazeBites — Bold fast food restaurant template preview"
+                        loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#E31837,#FFC300)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 07</div>
+                    <div class="card-name">BlazeBites</div>
+                    <div class="card-desc">Fast-food bold with fiery red and yellow accents. Bebas Neue uppercase
+                        headings, energetic fast food revolution.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Fast Food</span>
+                        <span class="meta-chip">Bold</span>
+                        <span class="meta-chip">Energetic</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 8 -->
+            <a href="demo8.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo8.png"
+                        alt="GreenLeaf Kitchen — Healthy organic restaurant template preview" loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#2D7A4F,#1F5C3A)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 08</div>
+                    <div class="card-name">GreenLeaf Kitchen</div>
+                    <div class="card-desc">Healthy & organic with fresh green and white palette. Josefin Sans headings,
+                        plant-powered eco dining concept.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Organic</span>
+                        <span class="meta-chip">Healthy</span>
+                        <span class="meta-chip">Eco</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 9 -->
+            <a href="demo9.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo9.png" alt="Neon Bites — Street food night market template preview"
+                        loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#FF6B35,#FFD166)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 09</div>
+                    <div class="card-name">Neon Bites</div>
+                    <div class="card-desc">Street food with dark urban background and neon orange glow. Bungee headings,
+                        late-night food truck vibes.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Street Food</span>
+                        <span class="meta-chip">Dark</span>
+                        <span class="meta-chip">Neon</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 10 -->
+            <a href="demo10.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo10.png" alt="Familio Kitchen — Family restaurant template preview"
+                        loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#4A90D9,#D94A4A)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 10</div>
+                    <div class="card-name">Familio Kitchen</div>
+                    <div class="card-desc">Family restaurant with soft blue and red accents. Fredoka headings, warm
+                        welcoming design for all ages.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Family</span>
+                        <span class="meta-chip">Warm</span>
+                        <span class="meta-chip">Playful</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 11 -->
+            <a href="demo11.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo11.png" alt="Grand Soirée — Event dining restaurant template preview"
+                        loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#6B3FA0,#C0C0C0)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 11</div>
+                    <div class="card-name">Grand Soirée</div>
+                    <div class="card-desc">Event dining with elegant purple and silver accents. Bodoni Moda headings,
+                        formal banquet and celebration focus.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Events</span>
+                        <span class="meta-chip">Formal</span>
+                        <span class="meta-chip">Elegant</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Demo 12 -->
+            <a href="demo12.html" class="demo-card" target="_blank">
+                <div class="card-preview">
+                    <img src="screenshots/demo12.png" alt="Palette — Contemporary creative dining template preview"
+                        loading="lazy">
+                    <div class="color-strip" style="background:linear-gradient(90deg,#7C3AED,#EC4899,#F97316)"></div>
+                    <div class="overlay"></div>
+                    <div class="preview-label">→ Preview Template</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-tag"><span class="tag-dot"></span> Demo 12</div>
+                    <div class="card-name">Palette</div>
+                    <div class="card-desc">Contemporary creative with gradient purple, pink, and orange. Space Mono
+                        headings, artistic molecular gastronomy.</div>
+                    <div class="card-meta">
+                        <span class="meta-chip">Creative</span>
+                        <span class="meta-chip">Artistic</span>
+                        <span class="meta-chip">Gradient</span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <footer class="landing-footer">
+        <p>Universal Restaurant Design &copy; 2026 &nbsp;·&nbsp; 12 Premium Templates &nbsp;·&nbsp; Built with Bootstrap
+            5, AOS, & Vanilla JS</p>
+    </footer>
+
+</body>
+
+</html>

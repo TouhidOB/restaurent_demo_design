@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Grab your table before the rush at Blaze Bites — bold flavors, fast service, and the energy of the city in every bite.">
+    <title>Blaze Bites | Grab Your Table Before the Rush!</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rubik:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="shared-styles.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #FFFDF5;
+            --bg-secondary: #FFF5E6;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #555;
+            --accent: #E31837;
+            --accent-dark: #B71530;
+            --accent-light: rgba(227, 24, 55, .08);
+            --border: #FFE0B2;
+            --shadow: rgba(0, 0, 0, .06);
+            --shadow-hover: rgba(227, 24, 55, .12);
+            --font-heading: 'Bebas Neue', sans-serif;
+            --font-body: 'Rubik', sans-serif;
+            --whatsapp: #25D366;
+            --cta-grad: linear-gradient(135deg, #E31837 0%, #FFC300 100%);
+            --skeleton-a: #ffe0b2;
+            --skeleton-b: #fff5e6;
+            --nav-bg: rgba(255, 253, 245, .75);
+            --nav-bg-scroll: rgba(255, 253, 245, .95);
+            --footer-bg: #1A1A1A;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            letter-spacing: 2px;
+            text-transform: uppercase
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            line-height: 1.05
+        }
+
+        .hero-badge {
+            background: var(--accent);
+            color: #fff
+        }
+
+        .dish-badge {
+            background: var(--accent);
+            color: #fff
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--accent);
+            border-color: var(--accent)
+        }
+
+        .counter-number {
+            color: var(--accent)
+        }
+
+        .section-divider {
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent), #FFC300)
+        }
+
+        .nav-cta {
+            background: var(--accent) !important
+        }
+
+        .nav-cta:hover {
+            background: var(--accent-dark) !important
+        }
+
+        .btn-primary-custom {
+            background: var(--accent);
+            font-family: var(--font-heading);
+            letter-spacing: 2px;
+            font-size: 1.1rem
+        }
+
+        .btn-primary-custom:hover {
+            background: var(--accent-dark)
+        }
+    </style>
+</head>
+
+<body>
+    <div class="skeleton-wrapper" id="skeletonLoader">
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-glass fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">🔥 <span>BLAZE</span>BITES</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Find Us</a></li>
+                    <li class="nav-item ms-2"><a class="nav-link nav-cta" href="#order">ORDER NOW</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="hero-badge">⚡ FAST & FRESH</span>
+                    <h1 class="hero-title">GRAB YOUR TABLE <span class="accent-text">BEFORE THE RUSH!</span></h1>
+                    <p class="hero-subtitle">Bold flavors. Lightning speed. Maximum crunch. Blaze Bites is where the
+                        city comes to eat when hunger can't wait!</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#menu" class="btn-primary-custom"><i class="bi bi-fire"></i> SEE MENU</a>
+                        <a href="tel:+919876543210" class="btn-outline-custom"><i class="bi bi-telephone"></i> Call</a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="hero-img-wrapper" data-parallax>
+                        <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Juicy double cheeseburger with crispy fries and sauce closeup in vibrant fast food setting">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="menu">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title"><span class="accent-text">HOT</span> PICKS</h2>
+                <p class="section-subtitle">The ones everyone's talking about</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="popular">Popular</button>
+                <button class="filter-btn" data-filter="chef">Chef Special</button>
+            </div>
+            <div class="row g-4" id="dishGrid">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100" data-category="popular">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Double smashed cheeseburger with melted cheese and brioche bun">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">🔥 #1 PICK</span>
+                            <h5 class="card-title">BLAZE BURGER</h5>
+                            <p class="card-text">Double smashed patty, melted cheese, signature Blaze sauce, pickles,
+                                brioche bun.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200" data-category="popular">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Crispy loaded fries with cheese sauce and jalapeños">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">⭐ BANGER</span>
+                            <h5 class="card-title">LOADED BLAZE FRIES</h5>
+                            <p class="card-text">Crispy fries loaded with cheese sauce, bacon bits, jalapeños, and sour
+                                cream.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-category="chef">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/2983101/pexels-photo-2983101.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Spicy chicken wings with hot sauce glaze on a plate">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">👨‍🍳 NEW DROP</span>
+                            <h5 class="card-title">INFERNO WINGS</h5>
+                            <p class="card-text">12 pieces of crispy fried chicken wings tossed in our legendary Inferno
+                                hot sauce.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-alt" id="features">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">WHY <span class="accent-text">BLAZE</span>?</h2>
+                <p class="section-subtitle">The fast food revolution starts here</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-lightning-charge"></i></div>
+                        <h5>Lightning Speed</h5>
+                        <p>Order in, eat out in 5 minutes</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-fire"></i></div>
+                        <h5>Bold Flavors</h5>
+                        <p>Sauces made in-house daily</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-truck"></i></div>
+                        <h5>Speed Delivery</h5>
+                        <p>30-min delivery guarantee</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-cash-coin"></i></div>
+                        <h5>Pocket Friendly</h5>
+                        <p>Big taste, small price tag</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="counter-section" id="stats">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="10">0</span>+</div>
+                        <div class="counter-label">Years of Fire</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="5000">0</span>+</div>
+                        <div class="counter-label">Blazers Fed</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="50">0</span>+</div>
+                        <div class="counter-label">Menu Bangers</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="slide-right" data-aos-duration="1000">
+                    <img class="about-img"
+                        src="https://images.pexels.com/photos/1552635/pexels-photo-1552635.jpeg?auto=compress&cs=tinysrgb&w=800"
+                        alt="Energetic Blaze Bites restaurant interior with bold red and yellow decor">
+                </div>
+                <div class="col-lg-6" data-aos="slide-left" data-aos-duration="1000">
+                    <h2 class="section-title">ABOUT <span class="accent-text">BLAZE</span></h2>
+                    <p class="text-secondary-custom">BlazeBites was born from one simple idea: fast food doesn't have to
+                        be boring. We use premium ingredients, craft our sauces from scratch, and cook everything fresh
+                        — no microwaves, no shortcuts.</p>
+                    <p class="text-secondary-custom">With FSSAI-certified kitchens and a 30-minute delivery guarantee,
+                        we've been fueling the city's hunger since 2014. Come taste the blaze! 🔥</p>
+                    <a href="#contact" class="btn-primary-custom mt-3"><i class="bi bi-geo-alt"></i> FIND US</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-alt" id="testimonials">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">THE <span class="accent-text">HYPE</span> IS REAL</h2>
+                <p class="section-subtitle">What the Blazers are saying</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Best burger in town! The Blaze Burger is absolutely insane. Fast, fresh, and absolutely
+                            fire! 🔥"</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Riya">
+                            <div>
+                                <div class="reviewer-name">Riya K.</div>
+                                <div class="reviewer-desc">Burger Addict</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Loaded fries are out of this world! Great value for money and the delivery is super fast."
+                        </p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Sahil">
+                            <div>
+                                <div class="reviewer-name">Sahil B.</div>
+                                <div class="reviewer-desc">Late Night Regular</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"The Inferno Wings are a 10/10. Perfect level of spice and the portions are super generous!"
+                        </p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Tanya">
+                            <div>
+                                <div class="reviewer-name">Tanya M.</div>
+                                <div class="reviewer-desc">Wing Lover</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="order">
+        <div class="container" data-aos="fade-up">
+            <h2>HUNGRY? LET'S GO! 🔥</h2>
+            <p>Order now — fresh, hot, and at your door in 30 minutes flat.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="tel:+919876543210" class="btn-cta-white"><i class="bi bi-telephone-fill"></i> CALL NOW</a>
+                <a href="https://wa.me/919876543210" class="btn-cta-outline"><i class="bi bi-whatsapp"></i> WHATSAPP</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding contact-section" id="contact">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">FIND <span class="accent-text">US</span></h2>
+                <p class="section-subtitle">Come grab a bite!</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-info-item"><i class="bi bi-geo-alt-fill"></i>
+                        <div>
+                            <h6>Location</h6>
+                            <p>Rajouri Garden, New Delhi</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-telephone-fill"></i>
+                        <div>
+                            <h6>Phone</h6>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-clock-fill"></i>
+                        <div>
+                            <h6>Hours</h6>
+                            <p>Mon–Sun: 11 AM – 1 AM</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-truck"></i>
+                        <div>
+                            <h6>Delivery</h6>
+                            <p>Dine-in | Takeaway | Home Delivery</p>
+                        </div>
+                    </div>
+                    <div class="map-wrapper"><iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.948!2d77.2167!3d28.6315"
+                            allowfullscreen loading="lazy" title="Map"></iframe></div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+                    <form class="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6"><input type="text" class="form-control" placeholder="Name"></div>
+                            <div class="col-md-6"><input type="email" class="form-control" placeholder="Email"></div>
+                            <div class="col-md-6"><input type="tel" class="form-control" placeholder="Phone"></div>
+                            <div class="col-md-6"><input type="text" class="form-control" placeholder="Subject"></div>
+                            <div class="col-12"><textarea class="form-control" rows="5"
+                                    placeholder="Message"></textarea></div>
+                            <div class="col-12"><button type="submit"
+                                    class="btn-primary-custom w-100 justify-content-center"><i class="bi bi-send"></i>
+                                    SEND</button></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5>🔥 <span style="color:var(--accent)">BLAZE</span>BITES</h5>
+                    <p>Fast food done right. Bold flavors, fresh ingredients, lightning-fast delivery.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home">Home</a></li>
+                        <li class="mb-2"><a href="#menu">Menu</a></li>
+                        <li class="mb-2"><a href="#about">About</a></li>
+                        <li class="mb-2"><a href="#contact">Find Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt"></i> Rajouri Garden, Delhi</p>
+                    <p><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                    <p><i class="bi bi-clock"></i> 11 AM – 1 AM</p>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Follow Us</h5>
+                    <div class="footer-social"><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a
+                            href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#"
+                            aria-label="Twitter"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BlazeBites. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" aria-label="WhatsApp"><i
+            class="bi bi-whatsapp"></i></a>
+    <div class="mobile-sticky-bar"><a href="tel:+919876543210" class="btn btn-call"><i class="bi bi-telephone-fill"></i>
+            Call</a><a href="#order" class="btn btn-order"><i class="bi bi-bag-fill"></i> Order</a></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="shared-scripts.js"></script>
+</body>
+
+</html>

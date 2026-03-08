@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Reserve your table at The Golden Plate — refined dining with authentic flavors and premium ingredients.">
+<title>The Golden Plate | Refined Dining Experience</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="shared-styles.css" rel="stylesheet">
+<style>
+:root{--bg-primary:#FAF7F2;--bg-secondary:#F5F0EB;--bg-card:#FFFFFF;--text-primary:#2D2D2D;--text-secondary:#6B6B6B;--accent:#C4A35A;--accent-dark:#A8893E;--accent-light:#E8D5A3;--border:#E8E2DA;--shadow:rgba(0,0,0,0.06);--shadow-hover:rgba(0,0,0,0.12);--font-heading:'Playfair Display',serif;--font-body:'Inter',sans-serif;--whatsapp:#25D366;--cta-grad:linear-gradient(135deg,#C4A35A 0%,#A8893E 100%);--skeleton-a:#ece7df;--skeleton-b:#f5f0eb;--nav-bg:rgba(250,247,242,0.75);--nav-bg-scroll:rgba(250,247,242,0.95);--footer-bg:#2D2D2D;}
+</style>
+</head>
+<body>
+<!-- Skeleton Loader -->
+<div class="skeleton-wrapper" id="skeletonLoader"><div class="skeleton-line"></div><div class="skeleton-line"></div><div class="skeleton-line"></div></div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-glass fixed-top" id="mainNav">
+<div class="container">
+<a class="navbar-brand" href="#">The <span>Golden</span> Plate</a>
+<button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto align-items-center">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+<li class="nav-item ms-2"><a class="nav-link nav-cta" href="#order">Reserve Now</a></li>
+</ul></div></div></nav>
+
+<!-- Hero -->
+<section class="hero-section" id="home">
+<div class="container"><div class="row align-items-center g-5">
+<div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+<span class="hero-badge">✨ Premium Dining</span>
+<h1 class="hero-title">Reserve Your Table for a <span class="accent-text">Refined Dining</span> Experience</h1>
+<p class="hero-subtitle">Discover authentic flavors crafted with premium ingredients in a warm, elegant ambiance. Over 10 years of culinary excellence serving the finest multi-cuisine dishes.</p>
+<div class="d-flex flex-wrap gap-3">
+<a href="#menu" class="btn-primary-custom"><i class="bi bi-book"></i> View Menu</a>
+<a href="tel:+919876543210" class="btn-outline-custom"><i class="bi bi-telephone"></i> Call Now</a>
+</div></div>
+<div class="col-lg-6" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+<div class="hero-img-wrapper" data-parallax>
+<img src="https://images.pexels.com/photos/1579739/pexels-photo-1579739.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Elegant restaurant interior with warm ambient lighting and refined table settings">
+</div></div></div></div></section>
+
+<!-- Popular Dishes -->
+<section class="section-padding" id="menu">
+<div class="container">
+<div class="text-center" data-aos="fade-up">
+<h2 class="section-title">Our <span class="accent-text">Popular</span> Dishes</h2>
+<p class="section-subtitle">Handcrafted with love using only the finest ingredients</p><div class="section-divider"></div></div>
+<div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+<button class="filter-btn active" data-filter="all">All</button>
+<button class="filter-btn" data-filter="popular">Popular</button>
+<button class="filter-btn" data-filter="chef">Chef Special</button></div>
+<div class="row g-4" id="dishGrid">
+<div class="col-md-4" data-aos="fade-up" data-aos-delay="100" data-category="popular">
+<div class="dish-card"><div class="card-img-top-wrapper">
+<img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Signature butter chicken with rich creamy tomato gravy"></div>
+<div class="card-body"><span class="dish-badge">🔥 Signature</span><h5 class="card-title">Royal Butter Chicken</h5>
+<p class="card-text">Tender chicken in a velvety tomato-butter sauce, slow-cooked with aromatic spices.</p></div></div></div>
+<div class="col-md-4" data-aos="fade-up" data-aos-delay="200" data-category="popular">
+<div class="dish-card"><div class="card-img-top-wrapper">
+<img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Freshly made pasta with rich tomato basil sauce"></div>
+<div class="card-body"><span class="dish-badge">⭐ Best Seller</span><h5 class="card-title">Pasta Arrabbiata</h5>
+<p class="card-text">Al dente pasta tossed in a fiery tomato sauce with garlic and Parmesan cheese.</p></div></div></div>
+<div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-category="chef">
+<div class="dish-card"><div class="card-img-top-wrapper">
+<img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Chef special grilled salmon fillet with herb garnish"></div>
+<div class="card-body"><span class="dish-badge">👨‍🍳 Chef Special</span><h5 class="card-title">Grilled Herb Salmon</h5>
+<p class="card-text">Atlantic salmon, herb-crusted and grilled to perfection with seasonal vegetables.</p></div></div></div>
+</div></div></section>
+
+<!-- Why Choose Us -->
+<section class="section-padding bg-alt" id="features">
+<div class="container">
+<div class="text-center" data-aos="fade-up">
+<h2 class="section-title">Why <span class="accent-text">Choose</span> Us</h2>
+<p class="section-subtitle">What makes our dining experience truly special</p><div class="section-divider"></div></div>
+<div class="row g-4">
+<div class="col-md-3" data-aos="fade-up" data-aos-delay="100"><div class="feature-card"><div class="feature-icon"><i class="bi bi-leaf"></i></div><h5>Fresh Ingredients</h5><p>Sourced daily from local farms</p></div></div>
+<div class="col-md-3" data-aos="fade-up" data-aos-delay="200"><div class="feature-card"><div class="feature-icon"><i class="bi bi-shield-check"></i></div><h5>Hygienic Kitchen</h5><p>FSSAI certified standards</p></div></div>
+<div class="col-md-3" data-aos="fade-up" data-aos-delay="300"><div class="feature-card"><div class="feature-icon"><i class="bi bi-lightning"></i></div><h5>Fast Service</h5><p>Quick without compromising quality</p></div></div>
+<div class="col-md-3" data-aos="fade-up" data-aos-delay="400"><div class="feature-card"><div class="feature-icon"><i class="bi bi-heart"></i></div><h5>Local Favorite</h5><p>Loved by thousands since 2014</p></div></div>
+</div></div></section>
+
+<!-- Counters -->
+<section class="counter-section" id="stats">
+<div class="container"><div class="row">
+<div class="col-md-4" data-aos="zoom-in" data-aos-delay="100"><div class="counter-item"><div class="counter-number"><span class="counter" data-target="10">0</span>+</div><div class="counter-label">Years Experience</div></div></div>
+<div class="col-md-4" data-aos="zoom-in" data-aos-delay="200"><div class="counter-item"><div class="counter-number"><span class="counter" data-target="5000">0</span>+</div><div class="counter-label">Happy Customers</div></div></div>
+<div class="col-md-4" data-aos="zoom-in" data-aos-delay="300"><div class="counter-item"><div class="counter-number"><span class="counter" data-target="50">0</span>+</div><div class="counter-label">Signature Dishes</div></div></div>
+</div></div></section>
+
+<!-- About -->
+<section class="section-padding" id="about">
+<div class="container"><div class="row align-items-center g-5">
+<div class="col-lg-6" data-aos="slide-right" data-aos-duration="1000">
+<img class="about-img" src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Interior of The Golden Plate restaurant with elegant decor"></div>
+<div class="col-lg-6" data-aos="slide-left" data-aos-duration="1000">
+<h2 class="section-title">About <span class="accent-text">The Golden Plate</span></h2>
+<p class="text-secondary-custom">For over a decade, The Golden Plate has been the ultimate dining destination. Our chefs bring authentic recipes from around the world, using the freshest locally-sourced ingredients and premium spices.</p>
+<p class="text-secondary-custom">With FSSAI-certified hygienic kitchens and a commitment to culinary excellence, we've earned the trust of 5,000+ happy customers.</p>
+<a href="#contact" class="btn-primary-custom mt-3"><i class="bi bi-geo-alt"></i> Visit Us</a>
+</div></div></div></section>
+
+<!-- Testimonials -->
+<section class="section-padding bg-alt" id="testimonials">
+<div class="container">
+<div class="text-center" data-aos="fade-up">
+<h2 class="section-title">What Our <span class="accent-text">Guests</span> Say</h2>
+<p class="section-subtitle">Real experiences from our valued diners</p><div class="section-divider"></div></div>
+<div class="row g-4">
+<div class="col-md-4" data-aos="fade-up" data-aos-delay="100"><div class="testimonial-card"><div class="stars">★★★★★</div><p>"An extraordinary experience! The butter chicken was divine and the ambiance is perfect."</p><div class="reviewer"><img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Priya Sharma"><div><div class="reviewer-name">Priya Sharma</div><div class="reviewer-desc">Regular Diner</div></div></div></div></div>
+<div class="col-md-4" data-aos="fade-up" data-aos-delay="200"><div class="testimonial-card"><div class="stars">★★★★★</div><p>"The chef's special salmon was incredible. Fresh, perfectly cooked, beautifully presented."</p><div class="reviewer"><img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Rahul Mehta"><div><div class="reviewer-name">Rahul Mehta</div><div class="reviewer-desc">Food Enthusiast</div></div></div></div></div>
+<div class="col-md-4" data-aos="fade-up" data-aos-delay="300"><div class="testimonial-card"><div class="stars">★★★★★</div><p>"We celebrated our anniversary here and it was magical. Wonderful staff and amazing food."</p><div class="reviewer"><img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Anita Verma"><div><div class="reviewer-name">Anita Verma</div><div class="reviewer-desc">Anniversary Dinner</div></div></div></div></div>
+</div></div></section>
+
+<!-- CTA -->
+<section class="cta-section" id="order">
+<div class="container" data-aos="fade-up">
+<h2>Ready for an Unforgettable Meal?</h2>
+<p>Reserve your table or order online — experience the finest flavors.</p>
+<div class="d-flex flex-wrap justify-content-center gap-3">
+<a href="tel:+919876543210" class="btn-cta-white"><i class="bi bi-telephone-fill"></i> Call Now</a>
+<a href="https://wa.me/919876543210" class="btn-cta-outline"><i class="bi bi-whatsapp"></i> WhatsApp Order</a>
+</div></div></section>
+
+<!-- Contact -->
+<section class="section-padding contact-section" id="contact">
+<div class="container">
+<div class="text-center" data-aos="fade-up">
+<h2 class="section-title">Get In <span class="accent-text">Touch</span></h2>
+<p class="section-subtitle">Visit us or drop a message</p><div class="section-divider"></div></div>
+<div class="row g-5">
+<div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+<div class="contact-info-item"><i class="bi bi-geo-alt-fill"></i><div><h6>Location</h6><p>MG Road, Connaught Place, New Delhi</p></div></div>
+<div class="contact-info-item"><i class="bi bi-telephone-fill"></i><div><h6>Phone</h6><p>+91 98765 43210</p></div></div>
+<div class="contact-info-item"><i class="bi bi-clock-fill"></i><div><h6>Hours</h6><p>Mon–Sun: 11 AM – 11 PM</p></div></div>
+<div class="contact-info-item"><i class="bi bi-truck"></i><div><h6>Delivery</h6><p>Dine-in | Takeaway | Home Delivery</p></div></div>
+<div class="map-wrapper"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.948!2d77.2167!3d28.6315" allowfullscreen loading="lazy" title="Map of The Golden Plate"></iframe></div>
+</div>
+<div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+<form class="contact-form"><div class="row g-3">
+<div class="col-md-6"><input type="text" class="form-control" placeholder="Your Name"></div>
+<div class="col-md-6"><input type="email" class="form-control" placeholder="Your Email"></div>
+<div class="col-md-6"><input type="tel" class="form-control" placeholder="Phone Number"></div>
+<div class="col-md-6"><input type="text" class="form-control" placeholder="Subject"></div>
+<div class="col-12"><textarea class="form-control" rows="5" placeholder="Your Message"></textarea></div>
+<div class="col-12"><button type="submit" class="btn-primary-custom w-100 justify-content-center"><i class="bi bi-send"></i> Send Message</button></div>
+</div></form></div></div></div></section>
+
+<!-- Footer -->
+<footer class="footer"><div class="container"><div class="row g-4">
+<div class="col-lg-4"><h5>The <span style="color:var(--accent)">Golden</span> Plate</h5><p>Where culinary artistry meets authentic flavors. An unforgettable dining experience.</p></div>
+<div class="col-lg-2"><h5>Links</h5><ul class="list-unstyled"><li class="mb-2"><a href="#home">Home</a></li><li class="mb-2"><a href="#menu">Menu</a></li><li class="mb-2"><a href="#about">About</a></li><li class="mb-2"><a href="#contact">Contact</a></li></ul></div>
+<div class="col-lg-3"><h5>Contact</h5><p><i class="bi bi-geo-alt"></i> MG Road, New Delhi</p><p><i class="bi bi-telephone"></i> +91 98765 43210</p><p><i class="bi bi-clock"></i> 11 AM – 11 PM</p></div>
+<div class="col-lg-3"><h5>Follow Us</h5><div class="footer-social"><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a></div></div>
+</div><div class="footer-bottom"><p>&copy; 2026 The Golden Plate. All Rights Reserved.</p></div></div></footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<!-- Mobile Sticky Bar -->
+<div class="mobile-sticky-bar"><a href="tel:+919876543210" class="btn btn-call"><i class="bi bi-telephone-fill"></i> Call</a><a href="#order" class="btn btn-order"><i class="bi bi-bag-fill"></i> Order Now</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="shared-scripts.js"></script>
+</body>
+</html>

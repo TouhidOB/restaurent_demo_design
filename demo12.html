@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Where dining meets modern creativity at Palette — contemporary dining with artistic flair, gradient aesthetics, and experimental cuisine.">
+    <title>Palette | Where Dining Meets Modern Creativity</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Manrope:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="shared-styles.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #FAFAFA;
+            --bg-secondary: #F0F0F5;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A2E;
+            --text-secondary: #6C6C8A;
+            --accent: #7C3AED;
+            --accent-dark: #6025C0;
+            --accent-light: rgba(124, 58, 237, .08);
+            --border: #E0E0F0;
+            --shadow: rgba(26, 26, 46, .06);
+            --shadow-hover: rgba(124, 58, 237, .12);
+            --font-heading: 'Space Mono', monospace;
+            --font-body: 'Manrope', sans-serif;
+            --whatsapp: #25D366;
+            --cta-grad: linear-gradient(135deg, #7C3AED 0%, #EC4899 50%, #F97316 100%);
+            --skeleton-a: #e0e0f0;
+            --skeleton-b: #f0f0f5;
+            --nav-bg: rgba(250, 250, 250, .75);
+            --nav-bg-scroll: rgba(250, 250, 250, .95);
+            --footer-bg: #1A1A2E;
+        }
+
+        .section-title {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 2rem
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            line-height: 1.2
+        }
+
+        .accent-text {
+            background: linear-gradient(135deg, #7C3AED, #EC4899, #F97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .section-divider {
+            height: 3px;
+            background: linear-gradient(90deg, #7C3AED, #EC4899, #F97316)
+        }
+
+        .hero-badge {
+            background: linear-gradient(135deg, #7C3AED, #EC4899);
+            color: #fff
+        }
+
+        .dish-badge {
+            background: linear-gradient(135deg, #7C3AED, #EC4899);
+            color: #fff
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, #7C3AED, #EC4899) !important
+        }
+
+        .nav-cta:hover {
+            background: linear-gradient(135deg, #6025C0, #D4368A) !important
+        }
+
+        .btn-primary-custom {
+            background: linear-gradient(135deg, #7C3AED, #EC4899)
+        }
+
+        .btn-primary-custom:hover {
+            background: linear-gradient(135deg, #6025C0, #D4368A)
+        }
+
+        .counter-number {
+            background: linear-gradient(135deg, #7C3AED, #EC4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: linear-gradient(135deg, #7C3AED, #EC4899);
+            border-color: #7C3AED
+        }
+
+        .feature-icon {
+            background: linear-gradient(135deg, rgba(124, 58, 237, .1), rgba(236, 72, 153, .1))
+        }
+
+        .feature-card:hover .feature-icon {
+            background: linear-gradient(135deg, #7C3AED, #EC4899);
+            color: #fff
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #7C3AED 0%, #EC4899 50%, #F97316 100%)
+        }
+
+        .dish-card {
+            border-radius: 24px
+        }
+
+        .dish-card:hover {
+            border-color: rgba(124, 58, 237, .3)
+        }
+
+        .hero-img-wrapper {
+            border-radius: 24px
+        }
+
+        .hero-img-wrapper img {
+            border-radius: 24px
+        }
+    </style>
+</head>
+
+<body>
+    <div class="skeleton-wrapper" id="skeletonLoader">
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-glass fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">🎨 <span>Palette</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Creations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Vision</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Voices</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Connect</a></li>
+                    <li class="nav-item ms-2"><a class="nav-link nav-cta" href="#order">Reserve</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+                    <span class="hero-badge">🎨 Art + Food</span>
+                    <h1 class="hero-title">Where Dining Meets <span class="accent-text">Modern Creativity</span></h1>
+                    <p class="hero-subtitle">Palette is where culinary art meets visual storytelling. Every dish is a
+                        canvas, every flavor a brushstroke. Experience dining reimagined through the lens of modern
+                        creativity.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#menu" class="btn-primary-custom"><i class="bi bi-palette"></i> Explore</a>
+                        <a href="tel:+919876543210" class="btn-outline-custom"><i class="bi bi-telephone"></i>
+                            Connect</a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="hero-img-wrapper" data-parallax>
+                        <img src="https://images.pexels.com/photos/2290744/pexels-photo-2290744.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Artistic plated dish with colorful sauces and geometric food presentation in modern restaurant">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="menu">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title"><span class="accent-text">Edible</span> Art</h2>
+                <p class="section-subtitle">Where chefs become artists and plates become canvases</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="popular">Popular</button>
+                <button class="filter-btn" data-filter="chef">Chef Special</button>
+            </div>
+            <div class="row g-4" id="dishGrid">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100" data-category="popular">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Artistically plated deconstructed salmon with micro herb garnish and edible flowers">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">🎨 Canvas</span>
+                            <h5 class="card-title">Deconstructed Salmon</h5>
+                            <p class="card-text">Cured salmon, yuzu gel, micro herbs, edible flowers — a painting on a
+                                plate.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200" data-category="popular">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Colorful modern pasta dish with geometric vegetable arrangement">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">⭐ Iconic</span>
+                            <h5 class="card-title">Geometric Pasta</h5>
+                            <p class="card-text">Hand-cut pasta shapes in saffron cream with geometrically arranged
+                                seasonal vegetables.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-category="chef">
+                    <div class="dish-card">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=600"
+                                alt="Experimental dessert sphere with chocolate and gold leaf presentation">
+                        </div>
+                        <div class="card-body"><span class="dish-badge">👨‍🍳 Experimental</span>
+                            <h5 class="card-title">Chocolate Galaxy</h5>
+                            <p class="card-text">Dark chocolate sphere, passion fruit core, gold leaf dust, and liquid
+                                nitrogen vapor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-alt" id="features">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">The <span class="accent-text">Palette</span> Philosophy</h2>
+                <p class="section-subtitle">Where every detail is curated with intention</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-brush"></i></div>
+                        <h5>Artistic Plating</h5>
+                        <p>Every dish is a visual masterpiece</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-eyedropper"></i></div>
+                        <h5>Flavor Innovation</h5>
+                        <p>Molecular gastronomy techniques</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-image"></i></div>
+                        <h5>Gallery Space</h5>
+                        <p>Rotating art exhibitions</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-soundwave"></i></div>
+                        <h5>Sound Design</h5>
+                        <p>Curated ambient soundscapes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="counter-section" id="stats">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="10">0</span>+</div>
+                        <div class="counter-label">Years of Creativity</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="5000">0</span>+</div>
+                        <div class="counter-label">Creative Diners</div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="counter-item">
+                        <div class="counter-number"><span class="counter" data-target="50">0</span>+</div>
+                        <div class="counter-label">Edible Artworks</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="slide-right" data-aos-duration="1000">
+                    <img class="about-img"
+                        src="https://images.pexels.com/photos/3201920/pexels-photo-3201920.jpeg?auto=compress&cs=tinysrgb&w=800"
+                        alt="Palette restaurant interior with modern art walls and experimental lighting design">
+                </div>
+                <div class="col-lg-6" data-aos="slide-left" data-aos-duration="1000">
+                    <h2 class="section-title">Our <span class="accent-text">Vision</span></h2>
+                    <p class="text-secondary-custom">Palette was conceived at the intersection of art and gastronomy. We
+                        believe food is the ultimate art form — multi-sensory, ephemeral, and deeply personal. Our chefs
+                        are artists who use molecular techniques, seasonal ingredients, and boundless creativity.</p>
+                    <p class="text-secondary-custom">From our rotating gallery walls to our curated soundscapes, every
+                        element is designed to stimulate all five senses. FSSAI certified, sustainably operated, and
+                        endlessly creative.</p>
+                    <a href="#contact" class="btn-primary-custom mt-3"><i class="bi bi-geo-alt"></i> Visit Palette</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-alt" id="testimonials">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Creative <span class="accent-text">Voices</span></h2>
+                <p class="section-subtitle">What our guests create in words</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Not just dinner — it's an experience. The plating is Instagram gold and the flavors are
+                            mind-bending."</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Luna">
+                            <div>
+                                <div class="reviewer-name">Luna S.</div>
+                                <div class="reviewer-desc">Art Director</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Palette redefines dining. The chocolate galaxy dessert is pure theatre. A must for creative
+                            souls."</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Arjun">
+                            <div>
+                                <div class="reviewer-name">Arjun D.</div>
+                                <div class="reviewer-desc">Creative Director</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"Every visit is a new art exhibition and a new menu. This place is living, breathing
+                            creativity."</p>
+                        <div class="reviewer"><img
+                                src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100"
+                                alt="Zoya">
+                            <div>
+                                <div class="reviewer-name">Zoya M.</div>
+                                <div class="reviewer-desc">Food Photographer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="order">
+        <div class="container" data-aos="fade-up">
+            <h2>Create Your Next Memory 🎨</h2>
+            <p>Reserve your creative dining experience — where every plate tells a story.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="tel:+919876543210" class="btn-cta-white"><i class="bi bi-telephone-fill"></i> Call</a>
+                <a href="https://wa.me/919876543210" class="btn-cta-outline"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding contact-section" id="contact">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title"><span class="accent-text">Connect</span></h2>
+                <p class="section-subtitle">Find the creative space</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-info-item"><i class="bi bi-geo-alt-fill"></i>
+                        <div>
+                            <h6>Studio</h6>
+                            <p>Mehrauli, New Delhi</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-telephone-fill"></i>
+                        <div>
+                            <h6>Phone</h6>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-clock-fill"></i>
+                        <div>
+                            <h6>Hours</h6>
+                            <p>Tue–Sun: 12 PM – 11 PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item"><i class="bi bi-easel"></i>
+                        <div>
+                            <h6>Experience</h6>
+                            <p>Dine-in | Tasting Menu | Art Events</p>
+                        </div>
+                    </div>
+                    <div class="map-wrapper"><iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.948!2d77.2167!3d28.6315"
+                            allowfullscreen loading="lazy" title="Map"></iframe></div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+                    <form class="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6"><input type="text" class="form-control" placeholder="Name"></div>
+                            <div class="col-md-6"><input type="email" class="form-control" placeholder="Email"></div>
+                            <div class="col-md-6"><input type="tel" class="form-control" placeholder="Phone"></div>
+                            <div class="col-md-6"><input type="text" class="form-control" placeholder="Subject"></div>
+                            <div class="col-12"><textarea class="form-control" rows="5"
+                                    placeholder="Tell us your creative vision"></textarea></div>
+                            <div class="col-12"><button type="submit"
+                                    class="btn-primary-custom w-100 justify-content-center"><i class="bi bi-send"></i>
+                                    Send</button></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5>🎨 Palette</h5>
+                    <p>Where culinary art meets modern creativity. Every plate is a masterpiece.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home">Home</a></li>
+                        <li class="mb-2"><a href="#menu">Creations</a></li>
+                        <li class="mb-2"><a href="#about">Vision</a></li>
+                        <li class="mb-2"><a href="#contact">Connect</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Contact</h5>
+                    <p><i class="bi bi-geo-alt"></i> Mehrauli, New Delhi</p>
+                    <p><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                    <p><i class="bi bi-clock"></i> 12 PM – 11 PM</p>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Follow Us</h5>
+                    <div class="footer-social"><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a
+                            href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#"
+                            aria-label="Twitter"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="YouTube"><i
+                                class="bi bi-youtube"></i></a></div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Palette. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" aria-label="WhatsApp"><i
+            class="bi bi-whatsapp"></i></a>
+    <div class="mobile-sticky-bar"><a href="tel:+919876543210" class="btn btn-call"><i class="bi bi-telephone-fill"></i>
+            Call</a><a href="#order" class="btn btn-order"><i class="bi bi-bag-fill"></i> Reserve</a></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="shared-scripts.js"></script>
+</body>
+
+</html>
